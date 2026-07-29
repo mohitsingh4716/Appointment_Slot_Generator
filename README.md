@@ -54,6 +54,26 @@ Environment files are optional; every variable has a safe default. See `backend/
 
 ---
 
+## Screenshots
+
+### Home Page with Available Slots
+![Home](public/screenshots/home.png)
+<!-- 
+## Available Slots
+![Available Slots](public/screenshots/available-slots.png) -->
+
+### Booking Page
+![Booking Conflict](public/screenshots/booking.png)
+
+### Successful Booking
+![Booking Success](public/screenshots/booking-success.png)
+
+
+### Workflow diagram
+![Lunch Break](public/screenshots/workflow.png)
+
+---
+
 ## Assumptions and decisions
 
 ### Timezone
